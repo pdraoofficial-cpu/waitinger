@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/swast/.claude/**)",
+      "Read(//c/Users/swast/**)",
+      "Bash(gh api *)",
+      "Bash(curl -s https://api.github.com/repos/anthropics/skills/contents/skills/frontend-design)",
+      "Bash(mkdir -p ~/.claude/skills/frontend-design)",
+      "Bash(curl -sL https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md -o ~/.claude/skills/frontend-design/SKILL.md)",
+      "Bash(curl -sL https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/LICENSE.txt -o ~/.claude/skills/frontend-design/LICENSE.txt)",
+      "Read(//c/Users/swast/.claude/skills/**)",
+      "Read(//c/Users/swast/.claude/skills/frontend-design/**)",
+      "Bash(curl -s https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill)",
+      "Bash(curl -s https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/contents/)",
+      "Bash(curl -s https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/contents/cli)",
+      "Bash(curl -s \"https://api.github.com/search/code?q=repo:nextlevelbuilder/ui-ux-pro-max-skill+filename:package.json\")",
+      "Bash(curl -s https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/cli/package.json)",
+      "Bash(curl -s https://api.github.com/repos/nextlevelbuilder/ui-ux-pro-max-skill/contents/cli/src)",
+      "Bash(where npm *)",
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(uipro --help)",
+      "Bash(uipro init *)",
+      "Bash(find ~/.claude/skills -maxdepth 3)"
+    ]
+  }
+}
