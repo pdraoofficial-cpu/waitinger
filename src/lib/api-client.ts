@@ -42,6 +42,16 @@ export async function apiPatch<T>(url: string, data: unknown): Promise<T> {
   return handle<T>(res);
 }
 
+export async function apiPut<T>(url: string, data: unknown): Promise<T> {
+  const res = await fetch(url, {
+    method: "PUT",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(data),
+  });
+  return handle<T>(res);
+}
+
 export async function apiUpload<T>(url: string, formData: FormData): Promise<T> {
   const res = await fetch(url, { method: "POST", credentials: "include", body: formData });
   return handle<T>(res);

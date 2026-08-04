@@ -84,12 +84,17 @@ export default async function CandidateDashboardPage() {
       )}
 
       <Card>
-        <CardHeader>
+        <CardHeader className="flex items-center justify-between">
           <CardTitle>Assessments</CardTitle>
+          <Link href="/candidate/assessments">
+            <Button size="sm" variant="secondary">
+              Browse available assessments
+            </Button>
+          </Link>
         </CardHeader>
         <CardContent>
           {candidate.attempts.length === 0 ? (
-            <p className="text-sm text-gray-500">No assessments assigned yet.</p>
+            <p className="text-sm text-gray-500">No assessments started yet.</p>
           ) : (
             <ul className="divide-y divide-gray-100">
               {candidate.attempts.map((attempt) => (
